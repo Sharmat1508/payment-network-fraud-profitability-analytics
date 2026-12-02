@@ -1,0 +1,1 @@
+Download fraudTrain.csv and fraudTest.csv from https://www.kaggle.com/datasets/kartik2112/fraud-detection and place them here. Both must contain is_fraud. Do not commit raw files or cardholder fields. Demo mode generates a separate, seeded synthetic dataset in memory, not the Kaggle data.

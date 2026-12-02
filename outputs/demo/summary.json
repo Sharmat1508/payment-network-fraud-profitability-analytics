@@ -1,0 +1,92 @@
+{
+  "source": "Custom synthetic demo (not Kaggle)",
+  "quality": {
+    "history": {
+      "input_rows": 160137,
+      "clean_rows": 160137,
+      "removed_rows": 0
+    },
+    "test": {
+      "input_rows": 39863,
+      "clean_rows": 39863,
+      "removed_rows": 0
+    }
+  },
+  "train_rows": 127771,
+  "validation_rows": 32366,
+  "test_rows": 39863,
+  "test_start": "2025-05-25 00:00:20",
+  "test_end": "2025-06-29 23:56:28",
+  "test_fraud_rate_pct": 0.5293128966710985,
+  "roc_auc": 0.7265653722934554,
+  "average_precision": 0.02248391244818053,
+  "selected_policy": "Value-weighted",
+  "selected_daily_capacity_pct": 5.0,
+  "assumptions": {
+    "review_cost": 0.5,
+    "legit_friction_cost": 1.0,
+    "prevention_fraction": 0.8
+  },
+  "test_policies": {
+    "No review": {
+      "reviewed": 0,
+      "review_rate_pct": 0.0,
+      "fraud_detected": 0,
+      "legitimate_reviewed": 0,
+      "recall_pct": 0.0,
+      "precision_pct": 0.0,
+      "fraud_value_capture_pct": 0.0,
+      "fraud_exposure": 28011.989999999998,
+      "potential_loss_avoided": 0.0,
+      "review_cost": 0.0,
+      "friction_cost": 0.0,
+      "net_benefit": 0.0
+    },
+    "Amount-only": {
+      "reviewed": 1980,
+      "review_rate_pct": 4.967012016155332,
+      "fraud_detected": 34,
+      "legitimate_reviewed": 1946,
+      "recall_pct": 16.113744075829384,
+      "precision_pct": 1.7171717171717171,
+      "fraud_value_capture_pct": 54.48042070556216,
+      "fraud_exposure": 28011.989999999998,
+      "potential_loss_avoided": 12208.840000000002,
+      "review_cost": 990.0,
+      "friction_cost": 1946.0,
+      "net_benefit": 9272.84
+    },
+    "Risk-score": {
+      "reviewed": 1980,
+      "review_rate_pct": 4.967012016155332,
+      "fraud_detected": 45,
+      "legitimate_reviewed": 1935,
+      "recall_pct": 21.327014218009477,
+      "precision_pct": 2.272727272727273,
+      "fraud_value_capture_pct": 35.461243560346844,
+      "fraud_exposure": 28011.989999999998,
+      "potential_loss_avoided": 7946.720000000001,
+      "review_cost": 990.0,
+      "friction_cost": 1935.0,
+      "net_benefit": 5021.72
+    },
+    "Value-weighted": {
+      "reviewed": 1980,
+      "review_rate_pct": 4.967012016155332,
+      "fraud_detected": 43,
+      "legitimate_reviewed": 1937,
+      "recall_pct": 20.379146919431278,
+      "precision_pct": 2.1717171717171717,
+      "fraud_value_capture_pct": 59.35515470339665,
+      "fraud_exposure": 28011.989999999998,
+      "potential_loss_avoided": 13301.248,
+      "review_cost": 990.0,
+      "friction_cost": 1937.0,
+      "net_benefit": 10374.248
+    }
+  },
+  "selected_vs_amount_bootstrap_95_interval": [
+    -4.85180000000006,
+    2154.668
+  ]
+}

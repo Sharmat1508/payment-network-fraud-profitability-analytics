@@ -1,0 +1,7 @@
+merchant_category,transactions,payment_volume,fraud_count,fraud_rate_pct,fraud_amount,fraud_amount_bps
+grocery_pos,9539,707851.92,25,0.2621,3131.14,44.23
+gas_transport,7975,589048.32,27,0.3386,3650.88,61.98
+shopping_net,7528,559644.88,73,0.9697,9919.4,177.24
+food_dining,6053,448294.39,18,0.2974,3134.41,69.92
+entertainment,4785,345092.73,14,0.2926,1057.12,30.63
+misc_net,3983,296869.83,54,1.3558,7119.04,239.8

@@ -1,0 +1,92 @@
+{
+  "source": "Kaggle Sparkov synthetic card transactions",
+  "quality": {
+    "history": {
+      "input_rows": 1296675,
+      "clean_rows": 1296675,
+      "removed_rows": 0
+    },
+    "test": {
+      "input_rows": 555719,
+      "clean_rows": 555719,
+      "removed_rows": 0
+    }
+  },
+  "train_rows": 1036895,
+  "validation_rows": 259780,
+  "test_rows": 555719,
+  "test_start": "2020-06-21 12:14:25",
+  "test_end": "2020-12-31 23:59:34",
+  "test_fraud_rate_pct": 0.3859864427885316,
+  "roc_auc": 0.9273673255249341,
+  "average_precision": 0.6413277573787853,
+  "selected_policy": "Amount-only",
+  "selected_daily_capacity_pct": 5.0,
+  "assumptions": {
+    "review_cost": 0.5,
+    "legit_friction_cost": 1.0,
+    "prevention_fraction": 0.8
+  },
+  "test_policies": {
+    "No review": {
+      "reviewed": 0,
+      "review_rate_pct": 0.0,
+      "fraud_detected": 0,
+      "legitimate_reviewed": 0,
+      "recall_pct": 0.0,
+      "precision_pct": 0.0,
+      "fraud_value_capture_pct": 0.0,
+      "fraud_exposure": 1133324.6800000002,
+      "potential_loss_avoided": 0.0,
+      "review_cost": 0.0,
+      "friction_cost": 0.0,
+      "net_benefit": 0.0
+    },
+    "Amount-only": {
+      "reviewed": 27693,
+      "review_rate_pct": 4.983273920812497,
+      "fraud_detected": 1613,
+      "legitimate_reviewed": 26080,
+      "recall_pct": 75.1981351981352,
+      "precision_pct": 5.824576607807027,
+      "fraud_value_capture_pct": 98.6994556581967,
+      "fraud_exposure": 1133324.6800000002,
+      "potential_loss_avoided": 894868.2319999998,
+      "review_cost": 13846.5,
+      "friction_cost": 26080.0,
+      "net_benefit": 854941.7320000001
+    },
+    "Risk-score": {
+      "reviewed": 27693,
+      "review_rate_pct": 4.983273920812497,
+      "fraud_detected": 1874,
+      "legitimate_reviewed": 25819,
+      "recall_pct": 87.36596736596736,
+      "precision_pct": 6.767053045896075,
+      "fraud_value_capture_pct": 91.62621782841612,
+      "fraud_exposure": 1133324.6800000002,
+      "potential_loss_avoided": 830738.0320000001,
+      "review_cost": 13846.5,
+      "friction_cost": 25819.0,
+      "net_benefit": 791072.5320000001
+    },
+    "Value-weighted": {
+      "reviewed": 27693,
+      "review_rate_pct": 4.983273920812497,
+      "fraud_detected": 1810,
+      "legitimate_reviewed": 25883,
+      "recall_pct": 84.38228438228438,
+      "precision_pct": 6.5359477124183005,
+      "fraud_value_capture_pct": 92.44622820708359,
+      "fraud_exposure": 1133324.6800000002,
+      "potential_loss_avoided": 838172.736,
+      "review_cost": 13846.5,
+      "friction_cost": 25883.0,
+      "net_benefit": 798443.236
+    }
+  },
+  "selected_vs_amount_bootstrap_95_interval": [
+    0.0,
+    0.0
+  ]
+}
