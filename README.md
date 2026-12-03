@@ -58,11 +58,15 @@ under hypothetical fraud prevention and review cost assumptions.
 | Risk-score | 91.63% | $791,072.53 |
 | Value-weighted | 92.45% | $798,443.24 |
 
-### Executive Dashboard
+## Interactive Power BI Dashboard
 
-![Payment Network Analytics](outputs/kaggle/executive_dashboard.png)
+Developed an interactive Power BI report to evaluate payment volume, merchant performance, fraud exposure, and transaction trends using synthetic payment data.
 
-[Detailed Results](outputs/kaggle/summary.json)
+![Merchant Performance Dashboard](merchant_performance_dashboard.png)
+
+[Download Power BI Report](Payment_Network_Analytics.pbix)
+
+The Merchant Performance page is complete. Additional fraud strategy and risk monitoring pages are planned.
 
 ## Outputs
 - `summary.json`: quality, train/validation/test rows, model metrics, chosen policy, test outcomes, paired-day uncertainty.
@@ -81,5 +85,3 @@ The value-weighted policy is promising in the exploratory demo, but do not deplo
 - [Discover Network](https://www.discoverglobalnetwork.com/about-us/about-discover-network/): merchant acceptance and network context.
 - [Kansas City Fed: Card-present and card-not-present fraud rates](https://www.kansascityfed.org/research/payments-system-research-briefings/new-data-on-card-present-and-card-not-present-fraud-rates-in-the-united-states/): payment risk and loss-allocation context. Synthetic fraud exposure here is not a network loss benchmark.
 
-## Power BI and GitHub
-See [Power BI walkthrough](docs/power_bi.md) and [publishing checklist](docs/publishing.md). The Python dashboard is included; the Power BI report must be created separately. 
