@@ -64,7 +64,8 @@ Developed an interactive Power BI report to evaluate payment volume, merchant pe
 
 ![Merchant Performance Dashboard](merchant_performance_dashboard.png)
 
-[Download Power BI Report](Payment_Network_Analytics.pbix)
+<img width="1350" height="763" alt="image" src="https://github.com/user-attachments/assets/cc19895b-1b2d-436d-a945-9dd7eba219ac" />
+
 
 The Merchant Performance page is complete. Additional fraud strategy and risk monitoring pages are planned.
 
